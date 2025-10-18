@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodingCamp-13Oct2025-CepiSeptiyana</title>
+
+    <!-- CSS EXTERNAL -->
+    <link rel="stylesheet" href="css//style.css" />
+
+    <!-- CSS CDN BOOTSTRAP  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body class="bg-info-subtle">
+    <!-- HEADER SECTION -->
+    <header>
+      <h1>Todo List App</h1>
+    </header>
+
+    <!-- MAIN SECTION -->
+    <main>
+      <!-- ADD TODO -->
+      <section>
+        <div>
+          <input id="text" type="text" placeholder="Add Todo..." />
+          <input id="date" type="date" placeholder="mm/dd/yy" />
+        </div>
+
+        <button
+          type="button"
+          class="btn btn-primary"
+          id="addTodo"
+          onclick="addTodo()"
+        >
+          Add
+        </button>
+      </section>
+
+      <!-- FILTER AND DELETE -->
+      <section>
+        <button type="button" class="btn btn-secondary">Filter</button>
+        <button type="button" class="btn btn-danger" onclick="deleteAllTodo()">
+          Delete All
+        </button>
+      </section>
+
+      <!-- SECTION TABLE -->
+      <section class="table-container">
+        <table class="table">
+          <thead>
+            <tr>
+              <th scope="col">task</th>
+              <th scope="col">due date</th>
+              <th scope="col">status</th>
+              <th scope="col">actions</th>
+            </tr>
+          </thead>
+
+          <tbody id="listTodos">
+            <tr id="empty">
+              <td colspan="4" class="text-center">Empty</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer></footer>
+
+    <!-- JAVASCRIPT EXTERNAL -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

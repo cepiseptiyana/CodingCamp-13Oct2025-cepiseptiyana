@@ -1,0 +1,21 @@
+body {
+  justify-items: center;
+  height: 100vh;
+  align-content: center;
+}
+
+main {
+  width: 500px;
+
+  & section {
+    margin-top: 10px;
+    display: flex;
+    gap: 5px;
+    justify-content: space-between;
+  }
+
+  & .table-container {
+    width: 100%;
+    overflow-x: auto;
+  }
+}
